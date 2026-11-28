@@ -2,28 +2,26 @@
 
 #### Your name
 
-TODO
+Yun Chen Chung
 
 #### Your section leader's name
 
-TODO
+Only Yun Chen Chung
 
 #### Project title
 
-TODO
+Snake game
 
-***
+
 
 Short answers for the below questions suffice. If you want to alter your plan for your project (and obtain approval for the same), be sure to email your section leader directly!
 
 #### What have you done for your project so far?
 
-TODO
-
+So far, I have started building a Snake Game using Python and Pygame. I ahve worked on drawing the game screen, including the grid, snack, food, and score. I have also stated working on the visual design of the game.
 #### What have you not done for your project yet?
 
-TODO
+I haven't finished the entire game yet. I still need to complete and test the game mechanics, making sure the snake moves correctly. Also need to adding game-over function.
 
 #### What problems, if any, have you encountered?
-
-TODO
+I haven't encountered any major problems so far.
