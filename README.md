@@ -43,3 +43,4 @@ I also explored how Python can create graphical applications rather than simply 
 In the future, I would like to add difficulty levels, a high-score system, and special fruits to make the game more challenging and entertaining. 
 
 ## Video 
+https://youtu.be/k4pPIdO4pYM
